@@ -17,4 +17,6 @@ runs:
       env:
         GOCD_ACCESS_TOKEN: ${{ inputs.gocd_access_token }}
         GOOGLE_OIDC_TOKEN: ${{ inputs.google_oidc_token }}
-      run: python3 -uS ${{ github.action_path }}/bin/validate-pipelines ${{ inputs.configrepo }}
+        ACTION_PATH: ${{ github.action_path }}
+        CONFIGREPO: ${{ inputs.configrepo }}
+      run: python3 -uS "$ACTION_PATH/bin/validate-pipelines" "$CONFIGREPO"
