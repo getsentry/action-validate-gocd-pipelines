@@ -1,0 +1,6 @@
+# local environment:
+.env
+mise.local.toml
+mise.local.lock
+
+__pycache__/

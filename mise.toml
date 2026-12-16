@@ -1,0 +1,14 @@
+min_version = "2026.12.5"
+
+[settings]
+minimum_release_age = "7d"
+
+[tools]
+uv = "0.13.13"
+
+[tasks.setup]
+description = "Install the pinned tools"
+
+[tasks.test]
+description = "Run bin/validate-pipelines against a fake curl"
+run = ["uv run --no-project --managed-python --python 3.12.16 -- python -m unittest discover -s tests -v"]
